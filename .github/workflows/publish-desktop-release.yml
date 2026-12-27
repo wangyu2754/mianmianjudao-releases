@@ -1,0 +1,134 @@
+name: Publish desktop release
+
+on:
+  push:
+    paths:
+      - 'release-request.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-desktop-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download, verify, publish release and update latest.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          eval "$(python3 - <<'PY'
+          import json, shlex
+          req = json.load(open('release-request.json', encoding='utf-8'))
+          version = str(req['version']).lstrip('v')
+          asset = req.get('assetName') or f'mianmianjudao-desktop-win-x64-v{version}.zip'
+          print('VERSION=' + shlex.quote(version))
+          print('SRC=' + shlex.quote(str(req['sourceUrl'])))
+          print('ASSET=' + shlex.quote(asset))
+          print('EXPECT_SHA=' + shlex.quote(str(req.get('sha256') or '').lower()))
+          print('EXPECT_SIZE=' + shlex.quote(str(req.get('size') or '')))
+          PY
+          )"
+          echo "Downloading v${VERSION} package from temporary source..."
+          curl -fL --retry 6 --retry-delay 6 --retry-all-errors --connect-timeout 30 --max-time 3600 -o "$ASSET" "$SRC"
+          actual_size="$(stat -c%s "$ASSET")"
+          actual_sha="$(sha256sum "$ASSET" | awk '{print $1}')"
+          echo "size=$actual_size sha256=$actual_sha"
+          if [ -n "$EXPECT_SIZE" ] && [ "$actual_size" != "$EXPECT_SIZE" ]; then
+            echo "size mismatch: expected $EXPECT_SIZE, got $actual_size" >&2
+            exit 1
+          fi
+          if [ -n "$EXPECT_SHA" ] && [ "$actual_sha" != "$EXPECT_SHA" ]; then
+            echo "sha256 mismatch: expected $EXPECT_SHA, got $actual_sha" >&2
+            exit 1
+          fi
+
+          TAG="v${VERSION}"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            python3 - <<'PY'
+          import json
+          req = json.load(open('release-request.json', encoding='utf-8'))
+          notes = req.get('notes') or []
+          open('RELEASE_NOTES.md', 'w', encoding='utf-8').write('\n'.join(str(x) for x in notes) + '\n')
+          PY
+            gh release create "$TAG" --title "面面俱到 v${VERSION}" --notes-file RELEASE_NOTES.md --latest
+          fi
+          gh release upload "$TAG" "$ASSET" --clobber
+
+          export VERSION ASSET EXPECT_SHA EXPECT_SIZE
+          python3 - <<'PY'
+          import json, os, time
+          version = os.environ['VERSION']
+          asset = os.environ['ASSET']
+          sha = os.environ['EXPECT_SHA'] or ''
+          size = int(os.environ['EXPECT_SIZE'] or 0)
+          req = json.load(open('release-request.json', encoding='utf-8'))
+          try:
+              old = json.load(open('latest.json', encoding='utf-8'))
+          except Exception:
+              old = {}
+          site_url = str(req.get('siteUrl') or (old.get('site') or {}).get('url') or '').strip()
+          page_url = site_url or (old.get('desktop') or {}).get('pageUrl') or None
+          asset_url = f'https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v{version}/{asset}'
+          fallbacks = []
+          for u in (req.get('fallbackUrls') or []):
+              u = str(u or '').strip()
+              if u.startswith('http') and u != asset_url and u not in fallbacks:
+                  fallbacks.append(u)
+          for prefix in ('https://ghproxy.net/', 'https://gh-proxy.com/'):
+              u = prefix + asset_url
+              if u not in fallbacks:
+                  fallbacks.append(u)
+          published = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+          old_mobile = old.get('mobile') if isinstance(old.get('mobile'), dict) else {}
+          req_mobile = req.get('mobile') if isinstance(req.get('mobile'), dict) else {}
+          mobile = dict(old_mobile)
+          mobile.update(req_mobile)
+          if mobile:
+              mobile.setdefault('version', version)
+              mobile.setdefault('publishedAt', published)
+              if site_url:
+                  mobile.setdefault('pageUrl', site_url)
+          manifest = {
+              'version': version,
+              'notes': [str(x) for x in (req.get('notes') or [])],
+              'updatedAt': published,
+              'site': {'url': site_url} if site_url else {},
+              'desktop': {
+                  'version': version,
+                  'url': asset_url,
+                  'fallbackUrls': fallbacks,
+                  'fileName': req.get('downloadFileName') or f'面面俱到-桌面端-Windows-x64-v{version}.zip',
+                  'size': size,
+                  'sha256': sha,
+                  'publishedAt': published,
+                  'pageUrl': page_url,
+              },
+          }
+          if mobile:
+              manifest['mobile'] = mobile
+          with open('latest.json', 'w', encoding='utf-8') as f:
+              json.dump(manifest, f, ensure_ascii=False, indent=2)
+              f.write('\n')
+          print(json.dumps(manifest, ensure_ascii=False, indent=2))
+          PY
+
+          git config user.name "mianmianjudao-release-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: publish latest.json for v${VERSION}"
+            git push
+          else
+            echo "latest.json unchanged"
+          fi
