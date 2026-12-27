@@ -1,45 +1,33 @@
 {
-  "version": "1.2.0",
-  "sourceUrl": "https://down.wss.show/cg4cmqt/l/p8/lp8ecg4cmqt?cdn_sign=1798397375-87-0-fee433444d3359d5a8efba4164bd461b&exp=4800&response-content-disposition=attachment%3B%20filename%3D%22%E9%9D%A2%E9%9D%A2%E4%BF%B1%E5%88%B0-%E6%A1%8C%E9%9D%A2%E7%AB%AF-Windows-x64-v1.2.0.zip%22%3B%20filename%2A%3Dutf-8%27%27%25E9%259D%25A2%25E9%259D%25A2%25E4%25BF%25B1%25E5%2588%25B0-%25E6%25A1%258C%25E9%259D%25A2%25E7%25AB%25AF-Windows-x64-v1.2.0.zip",
-  "assetName": "mianmianjudao-desktop-win-x64-v1.2.0.zip",
-  "downloadFileName": "面面俱到-桌面端-Windows-x64-v1.2.0.zip",
-  "size": 261496874,
-  "sha256": "6fc037cd73752a10fd7d1994fe7998021d69b639ebcb6e084ca4f4db5aa39612",
+  "version": "1.2.1",
+  "sourceUrl": "https://down.wss.show/9qexc25/l/p8/lp8l9qexc25?cdn_sign=1798398922-80-0-252f4ddc48732112f25d51882daa9b82&exp=4800&response-content-disposition=attachment%3B%20filename%3D%22%E9%9D%A2%E9%9D%A2%E4%BF%B1%E5%88%B0-%E6%A1%8C%E9%9D%A2%E7%AB%AF-Windows-x64-v1.2.1.zip%22%3B%20filename%2A%3Dutf-8%27%27%25E9%259D%25A2%25E9%259D%25A2%25E4%25BF%25B1%25E5%2588%25B0-%25E6%25A1%258C%25E9%259D%25A2%25E7%25AB%25AF-Windows-x64-v1.2.1.zip",
+  "assetName": "mianmianjudao-desktop-win-x64-v1.2.1.zip",
+  "downloadFileName": "面面俱到-桌面端-Windows-x64-v1.2.1.zip",
+  "size": 266560606,
+  "sha256": "3298c5315627826b7926d6be7da3943f2a178aabc27e7bf60bffe13389dd57cb",
   "notes": [
-    "新增无领导小组面试模式：开始面试时可选择标准面试或无领导小组面试；右侧“发送面试官转录 / 发送候选人转录”快捷键仅在无领导小组面试显示，并可在开始面试时或设置中隐藏。",
-    "回答区支持滚轮回看历史回答，流式回答时上翻查看旧内容不会被强制拉回底部。",
-    "辅助窗吸附屏幕左右侧时自动变为竖向长方形，转录模块移到下方，贴边使用更顺手。",
-    "普通用户无需配置环境或 API：所有账号统一使用内置共享模型服务，面向公众界面不再显示“模型服务”设置。",
-    "首次启动界面改为“创建账号”，并移除姓名示例等个人信息文案。",
-    "桌面端与移动端统一从同一个下载网站获取最新版本；应用内自动检查更新、弹出通知并可直接下载新版本安装包。"
+    "修复「面试档案」页面在较窄窗口下标签栏与配置卡片被挤压成竖排、重叠的问题，窗口缩放时自动换行或分列。",
+    "新增「界面小更新」机制：文字、样式、页面交互等小改动会在应用内自动下载并提示「立即应用」，无需重新下载安装包，所有账号和其他电脑上的同版本客户端都会在检查更新后收到。",
+    "完整安装包更新通道继续保留：涉及主程序或底层能力的更新仍通过应用内通知下载，下载网站链接始终指向最新版本。",
+    "本版本内置界面小更新接收能力，安装后后续小改动无需再重新下载完整安装包；其余功能与内置共享模型服务保持不变。"
   ],
   "siteUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj",
   "fallbackUrls": [],
   "mirrorParts": [
     {
-      "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885756036727834.bin",
+      "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885757492641812.bin",
       "size": 99000000,
-      "sha256": "796cd6676018a099447947fb76f12f7c4e297a7c64ed32c8713b34b4569c522f"
+      "sha256": "bc3fb103657e7e10604b9d69f218eff7c8101c469bfc4e7b219ed9daaf9b4ee2"
     },
     {
-      "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885756091477220.bin",
+      "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885757578819659.bin",
       "size": 99000000,
-      "sha256": "fa8e356ce8cb96ee0a7fcb5af48bb5103ab6b269d94fdb6eaf98bdb76429c497"
+      "sha256": "2630ed69a39a76deb2fc1607c704d789020b9fccc433594a2d846e60a4a826fc"
     },
     {
-      "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885756127936659.bin",
-      "size": 63496874,
-      "sha256": "feab46da69df29debf6c7df6fd9089c227a415884bb220d34ce4186fee3eb421"
+      "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885757686997080.bin",
+      "size": 68560606,
+      "sha256": "e736c4d5397229b99e78200cefb6fec57e373ffad1a39b18446fe8f8655c7618"
     }
-  ],
-  "mobile": {
-    "version": "1.2.0",
-    "url": "https://zcnxn216eu97.doubao.link/app/app_17mtg22wt11",
-    "notes": [
-      "针对手机和平板优化响应式布局。",
-      "内置共享模型服务，普通用户无需配置环境或 API，设置页不再显示模型 API 配置。",
-      "支持无领导小组面试与回答历史滚轮回看。",
-      "新增新版本通知与一键更新，下载入口与桌面端统一。"
-    ]
-  }
+  ]
 }
