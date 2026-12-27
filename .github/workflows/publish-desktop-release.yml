@@ -89,6 +89,19 @@ jobs:
               u = prefix + asset_url
               if u not in fallbacks:
                   fallbacks.append(u)
+          mirror_parts = []
+          for item in (req.get('mirrorParts') or []):
+              if not isinstance(item, dict):
+                  continue
+              u = str(item.get('url') or '').strip()
+              if not u.startswith('http'):
+                  continue
+              try:
+                  psize = int(item.get('size') or 0)
+              except Exception:
+                  psize = 0
+              psha = str(item.get('sha256') or '').strip().lower()
+              mirror_parts.append({'url': u, 'size': psize, 'sha256': psha})
           published = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
           old_mobile = old.get('mobile') if isinstance(old.get('mobile'), dict) else {}
           req_mobile = req.get('mobile') if isinstance(req.get('mobile'), dict) else {}
@@ -108,6 +121,7 @@ jobs:
                   'version': version,
                   'url': asset_url,
                   'fallbackUrls': fallbacks,
+                  'parts': mirror_parts,
                   'fileName': req.get('downloadFileName') or f'面面俱到-桌面端-Windows-x64-v{version}.zip',
                   'size': size,
                   'sha256': sha,
