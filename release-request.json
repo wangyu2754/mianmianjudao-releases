@@ -1,17 +1,17 @@
 {
   "version": "1.1.0",
-  "sourceUrl": "https://down.wss.show/6njoi8d/l/p7/lp7e6njoi8d?cdn_sign=1798388830-22-0-0f40409b7ad483ebf7c43a03e0ea24e9&exp=4800&response-content-disposition=attachment%3B%20filename%3D%22%E9%9D%A2%E9%9D%A2%E4%BF%B1%E5%88%B0-%E6%A1%8C%E9%9D%A2%E7%AB%AF-Windows-x64-v1.1.0.zip%22%3B%20filename%2A%3Dutf-8%27%27%25E9%259D%25A2%25E9%259D%25A2%25E4%25BF%25B1%25E5%2588%25B0-%25E6%25A1%258C%25E9%259D%25A2%25E7%25AB%25AF-Windows-x64-v1.1.0.zip",
+  "sourceUrl": "https://down.wss.show/17a55ph/l/p7/lp7i17a55ph?cdn_sign=1798389883-34-0-05d39daf9a41e2a67f8c6f7d679f5067&exp=4800&response-content-disposition=attachment%3B%20filename%3D%22%E9%9D%A2%E9%9D%A2%E4%BF%B1%E5%88%B0-%E6%A1%8C%E9%9D%A2%E7%AB%AF-Windows-x64-v1.1.0.zip%22%3B%20filename%2A%3Dutf-8%27%27%25E9%259D%25A2%25E9%259D%25A2%25E4%25BF%25B1%25E5%2588%25B0-%25E6%25A1%258C%25E9%259D%25A2%25E7%25AB%25AF-Windows-x64-v1.1.0.zip",
   "assetName": "mianmianjudao-desktop-win-x64-v1.1.0.zip",
   "downloadFileName": "面面俱到-桌面端-Windows-x64-v1.1.0.zip",
-  "size": 261491869,
-  "sha256": "ddd21f37339fdd8c20a0a46893a4440ca8f329015419afb99421606a1a39ba1a",
+  "size": 261492327,
+  "sha256": "99caa51df3e8a94542621242631cc50b145e18d788ff25f08eed3222d781c0ab",
   "notes": [
     "新增应用内更新：启动约 3 秒后自动检查更新，每 6 小时复查一次；发现新版本会弹系统通知并在主窗口顶部显示更新横幅。",
     "设置页「关于与更新」支持在应用内下载新版本安装包，下载完成后自动校验文件大小与 SHA-256，可一键打开安装包或所在文件夹。",
     "新增稳定更新清单与统一双端下载网站，桌面端与移动端入口在同一网站，页面与更新清单始终指向最新版本。",
     "移动端 PWA 新增应用更新卡片与版本清单检查，发现新版本会显示顶部横幅并支持立即更新。"
   ],
-  "siteUrl": "",
+  "siteUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj",
   "fallbackUrls": [],
   "mobile": {
     "version": "1.1.0",
