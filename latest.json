@@ -1,51 +1,55 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "notes": [
-    "新增应用内更新：启动约 3 秒后自动检查更新，每 6 小时复查一次；发现新版本会弹系统通知并在主窗口顶部显示更新横幅。",
-    "设置页「关于与更新」支持在应用内下载新版本安装包；下载自动切换备用线路并按分卷校验，完成后验证整包大小与 SHA-256，可一键打开安装包或所在文件夹。",
-    "新增稳定更新清单与统一双端下载网站，桌面端与移动端入口在同一网站，页面与更新清单始终指向最新版本；国内网络可走平台高速分卷并自动合并。",
-    "移动端 PWA 新增应用更新卡片与版本清单检查，发现新版本会显示顶部横幅并支持立即更新。"
+    "新增无领导小组面试模式：开始面试时可选择标准面试或无领导小组面试；右侧“发送面试官转录 / 发送候选人转录”快捷键仅在无领导小组面试显示，并可在开始面试时或设置中隐藏。",
+    "回答区支持滚轮回看历史回答，流式回答时上翻查看旧内容不会被强制拉回底部。",
+    "辅助窗吸附屏幕左右侧时自动变为竖向长方形，转录模块移到下方，贴边使用更顺手。",
+    "普通用户无需配置环境或 API：所有账号统一使用内置共享模型服务，面向公众界面不再显示“模型服务”设置。",
+    "首次启动界面改为“创建账号”，并移除姓名示例等个人信息文案。",
+    "桌面端与移动端统一从同一个下载网站获取最新版本；应用内自动检查更新、弹出通知并可直接下载新版本安装包。"
   ],
-  "updatedAt": "2026-12-27T17:19:32Z",
+  "updatedAt": "2026-12-27T18:50:46Z",
   "site": {
     "url": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
   "desktop": {
-    "version": "1.1.0",
-    "url": "https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.1.0/mianmianjudao-desktop-win-x64-v1.1.0.zip",
+    "version": "1.2.0",
+    "url": "https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.0/mianmianjudao-desktop-win-x64-v1.2.0.zip",
     "fallbackUrls": [
-      "https://ghproxy.net/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.1.0/mianmianjudao-desktop-win-x64-v1.1.0.zip",
-      "https://gh-proxy.com/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.1.0/mianmianjudao-desktop-win-x64-v1.1.0.zip"
+      "https://ghproxy.net/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.0/mianmianjudao-desktop-win-x64-v1.2.0.zip",
+      "https://gh-proxy.com/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.0/mianmianjudao-desktop-win-x64-v1.2.0.zip"
     ],
     "parts": [
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885750252449795.bin",
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885756036727834.bin",
         "size": 99000000,
-        "sha256": "8065bdb0ddec2564dead19dd205d4537650dd9d2fb5cabfc3bf7539686e726b5"
+        "sha256": "796cd6676018a099447947fb76f12f7c4e297a7c64ed32c8713b34b4569c522f"
       },
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885750311967892.bin",
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885756091477220.bin",
         "size": 99000000,
-        "sha256": "a7dff0f29b2efbb01114621ba0fc05565bb5a5e55ab823d0baaf5f95abb32a21"
+        "sha256": "fa8e356ce8cb96ee0a7fcb5af48bb5103ab6b269d94fdb6eaf98bdb76429c497"
       },
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885750361642007.bin",
-        "size": 68553229,
-        "sha256": "cbcb38dd9403d176e4863d3330b857c6018ca3aabb1ccb49e83f862e2b95b986"
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885756127936659.bin",
+        "size": 63496874,
+        "sha256": "feab46da69df29debf6c7df6fd9089c227a415884bb220d34ce4186fee3eb421"
       }
     ],
-    "fileName": "面面俱到-桌面端-Windows-x64-v1.1.0.zip",
-    "size": 266553229,
-    "sha256": "9a81481a812d4d08f58eb4a348d9a5cb617c9d1a2fb07b6a54d4eabadbbe17a4",
-    "publishedAt": "2026-12-27T17:19:32Z",
+    "fileName": "面面俱到-桌面端-Windows-x64-v1.2.0.zip",
+    "size": 261496874,
+    "sha256": "6fc037cd73752a10fd7d1994fe7998021d69b639ebcb6e084ca4f4db5aa39612",
+    "publishedAt": "2026-12-27T18:50:46Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
   "mobile": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "url": "https://zcnxn216eu97.doubao.link/app/app_17mtg22wt11",
     "notes": [
-      "新增应用启动自动检查更新、顶部新版本横幅与设置页「应用更新」卡片。",
-      "支持查看更新内容、检查更新并一键刷新到最新版本，更新清单与桌面端、下载网站共用。"
+      "针对手机和平板优化响应式布局。",
+      "内置共享模型服务，普通用户无需配置环境或 API，设置页不再显示模型 API 配置。",
+      "支持无领导小组面试与回答历史滚轮回看。",
+      "新增新版本通知与一键更新，下载入口与桌面端统一。"
     ],
     "publishedAt": "2026-12-27T16:28:11Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
