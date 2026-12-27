@@ -1,56 +1,44 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "notes": [
-    "修复「面试档案」页面在较窄窗口下标签栏与配置卡片被挤压成竖排、重叠的问题，窗口缩放时自动换行或分列。",
-    "新增「界面小更新」机制：文字、样式、页面交互等小改动会在应用内自动下载并提示「立即应用」，无需重新下载安装包，所有账号和其他电脑上的同版本客户端都会在检查更新后收到。",
-    "完整安装包更新通道继续保留：涉及主程序或底层能力的更新仍通过应用内通知下载，下载网站链接始终指向最新版本。",
-    "本版本内置界面小更新接收能力，安装后后续小改动无需再重新下载完整安装包；其余功能与内置共享模型服务保持不变。"
+    "修复实时面试误自动截图：只有明确提到屏幕、投屏、共享内容等画面时才自动截图，问「你的代码是怎么写的」这类普通问题不会再把无关桌面截图带进回答。",
+    "修复追问回答前后不连贯：生成回答时会参考此前几轮问答记录，追问时承接已提到的项目经历、技术细节和数字结论，不前言不搭后语；同时过滤语音识别重复词和候选人轨道的回声转录。",
+    "截图与问题无关时忽略无关画面，不再在回答开头描述「截到的是桌面图」；截图确实相关时仍会识别图片内容作答。",
+    "由于本次改动涉及桌面端主进程逻辑，需要安装一次 v1.2.2 完整包；安装后后续纯界面小改动仍可通过「界面小更新」免重装生效。所有账号继续共用内置模型服务。"
   ],
-  "updatedAt": "2026-12-27T19:32:45Z",
+  "updatedAt": "2026-12-27T20:52:53Z",
   "site": {
     "url": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
   "desktop": {
-    "version": "1.2.1",
-    "url": "https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.1/mianmianjudao-desktop-win-x64-v1.2.1.zip",
+    "version": "1.2.2",
+    "url": "https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.2/mianmianjudao-desktop-win-x64-v1.2.2.zip",
     "fallbackUrls": [
-      "https://ghproxy.net/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.1/mianmianjudao-desktop-win-x64-v1.2.1.zip",
-      "https://gh-proxy.com/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.1/mianmianjudao-desktop-win-x64-v1.2.1.zip"
+      "https://ghproxy.net/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.2/mianmianjudao-desktop-win-x64-v1.2.2.zip",
+      "https://gh-proxy.com/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.2/mianmianjudao-desktop-win-x64-v1.2.2.zip"
     ],
     "parts": [
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885757492641812.bin",
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885763137828992.bin",
         "size": 99000000,
-        "sha256": "bc3fb103657e7e10604b9d69f218eff7c8101c469bfc4e7b219ed9daaf9b4ee2"
+        "sha256": "afa65cbaf6d21f769770681d23cb8516fa6668221bdd8d997b8c00fac1beaac0"
       },
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885757578819659.bin",
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885763402408090.bin",
         "size": 99000000,
-        "sha256": "2630ed69a39a76deb2fc1607c704d789020b9fccc433594a2d846e60a4a826fc"
+        "sha256": "1526734ef7de5c6356665fe535d4a3f7e7fced41fd7ccfe532524aad252647f3"
       },
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885757686997080.bin",
-        "size": 68560606,
-        "sha256": "e736c4d5397229b99e78200cefb6fec57e373ffad1a39b18446fe8f8655c7618"
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885763594006553.bin",
+        "size": 68562307,
+        "sha256": "3f477be94fa60f781f0d68e66a7986f4e1ed5b229b6b9ba256d40e171f9e2603"
       }
     ],
-    "fileName": "面面俱到-桌面端-Windows-x64-v1.2.1.zip",
-    "size": 266560606,
-    "sha256": "3298c5315627826b7926d6be7da3943f2a178aabc27e7bf60bffe13389dd57cb",
-    "publishedAt": "2026-12-27T19:17:13Z",
+    "fileName": "面面俱到-桌面端-Windows-x64-v1.2.2.zip",
+    "size": 266562307,
+    "sha256": "1e136af575319bb835e24c87e7855281819c5a13c56c317af7c73760585ab5ae",
+    "publishedAt": "2026-12-27T20:52:53Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
-  },
-  "hotUpdate": {
-    "id": "20261228-3",
-    "rev": 3,
-    "baseVersion": "1.2.1",
-    "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885759018986728.zip",
-    "size": 703775,
-    "sha256": "81ee4fbc3650c82e1fcef33f65731eeffda43dac73eff3cef4c0ce912a50b913",
-    "notes": [
-      "修复「用户管理」页面当前登录账号的最近登录时间错误显示为「从未登录」的问题：当前账号现在显示「当前登录中」，其他账号显示最近登录时间或「暂无记录」。"
-    ],
-    "publishedAt": "2026-12-27T19:32:45Z"
   },
   "mobile": {
     "version": "1.2.0",
