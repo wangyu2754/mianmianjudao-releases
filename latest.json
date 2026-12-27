@@ -6,7 +6,7 @@
     "完整安装包更新通道继续保留：涉及主程序或底层能力的更新仍通过应用内通知下载，下载网站链接始终指向最新版本。",
     "本版本内置界面小更新接收能力，安装后后续小改动无需再重新下载完整安装包；其余功能与内置共享模型服务保持不变。"
   ],
-  "updatedAt": "2026-12-27T19:17:13Z",
+  "updatedAt": "2026-12-27T19:31:42Z",
   "site": {
     "url": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
@@ -41,16 +41,16 @@
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
   "hotUpdate": {
-    "id": "20261228-1",
-    "rev": 1,
+    "id": "20261228-2",
+    "rev": 2,
     "baseVersion": "1.2.1",
-    "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885758188700697.zip",
-    "size": 703716,
-    "sha256": "191e3b51d83ada13dadd877c20f4307f96ef3604d42bf27e2b7926473a34ceb8",
+    "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885758928670723.zip",
+    "size": 703765,
+    "sha256": "12709fd3cbf00c6b91e56197be0646d97b14fdf148196b15c2d1bab248369498",
     "notes": [
-      "「关于与更新」页的当前版本旁会显示已生效的界面修订号，应用界面小更新后更容易确认版本。"
+      "修复「用户管理」页面当前登录账号的最近登录时间错误显示为「从未登录」的问题：当前账号现在显示「当前登录中」，其他账号的历史登录时间正常显示。"
     ],
-    "publishedAt": "2026-12-27T19:25:00Z"
+    "publishedAt": "2026-12-27T19:31:42Z"
   },
   "mobile": {
     "version": "1.2.0",
