@@ -40,6 +40,18 @@
     "publishedAt": "2026-12-27T19:17:13Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
+  "hotUpdate": {
+    "id": "20261228-1",
+    "rev": 1,
+    "baseVersion": "1.2.1",
+    "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885758188700697.zip",
+    "size": 703716,
+    "sha256": "191e3b51d83ada13dadd877c20f4307f96ef3604d42bf27e2b7926473a34ceb8",
+    "notes": [
+      "「关于与更新」页的当前版本旁会显示已生效的界面修订号，应用界面小更新后更容易确认版本。"
+    ],
+    "publishedAt": "2026-12-27T19:25:00Z"
+  },
   "mobile": {
     "version": "1.2.0",
     "url": "https://zcnxn216eu97.doubao.link/app/app_17mtg22wt11",
