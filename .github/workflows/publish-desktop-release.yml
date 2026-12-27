@@ -129,6 +129,9 @@ jobs:
                   'pageUrl': page_url,
               },
           }
+          hot_update = req.get('hotUpdate')
+          if isinstance(hot_update, dict) and hot_update:
+              manifest['hotUpdate'] = hot_update
           if mobile:
               manifest['mobile'] = mobile
           with open('latest.json', 'w', encoding='utf-8') as f:
