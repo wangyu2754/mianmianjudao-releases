@@ -51,5 +51,17 @@
     ],
     "publishedAt": "2026-12-27T16:28:11Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
+  },
+  "hotUpdate": {
+    "id": "20261228-4",
+    "rev": 4,
+    "baseVersion": "1.2.2",
+    "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885807295592522.zip",
+    "size": 703816,
+    "sha256": "acb49973b407e82ea1cefcf5090c904130ea853f1d30cd88bde283695f3a1747",
+    "notes": [
+      "修复设置页「当前运行状态」中「环境变量 Key」一行把「未检测到」和「已保存 Key」挤在一起、看起来互相矛盾的问题：现在统一显示为「共享 API Key：已保存 Key（全账号共享）」，状态清楚且窄窗口自动换行不重叠。"
+    ],
+    "publishedAt": "2026-12-28T03:45:00Z"
   }
 }
