@@ -1,43 +1,43 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "notes": [
-    "修复实时面试误自动截图：只有明确提到屏幕、投屏、共享内容等画面时才自动截图，问「你的代码是怎么写的」这类普通问题不会再把无关桌面截图带进回答。",
-    "修复追问回答前后不连贯：生成回答时会参考此前几轮问答记录，追问时承接已提到的项目经历、技术细节和数字结论，不前言不搭后语；同时过滤语音识别重复词和候选人轨道的回声转录。",
-    "截图与问题无关时忽略无关画面，不再在回答开头描述「截到的是桌面图」；截图确实相关时仍会识别图片内容作答。",
-    "由于本次改动涉及桌面端主进程逻辑，需要安装一次 v1.2.2 完整包；安装后后续纯界面小改动仍可通过「界面小更新」免重装生效。所有账号继续共用内置模型服务。"
+    "重写实时回答策略：问学习成绩、兴趣爱好、个人情况等轻松聊天或私人问题时，直接简短回答（约 30–140 字），不再硬扯实习项目、测试用例数量和岗位。",
+    "正式面试题改为自然口语化的回答（约 150–300 字），不再套用加粗小标题和固定要点模板；追问时承接上一轮说过的内容，前后保持连贯。",
+    "聊天型问题不再把完整简历、职位描述和项目清单全部塞给模型，只保留必要的基础背景，避免答非所问和一堆废话；正式面试题、自我介绍和截图题仍按对应场景作答。",
+    "本次修改涉及桌面端主进程的模型调用与提示词逻辑，需要更新一次 v1.2.3 完整包；已安装 v1.2.2 的用户会在应用内看到新版本通知并可直接下载安装。所有账号继续共用内置模型服务，普通用户无需配置环境或 API。"
   ],
-  "updatedAt": "2026-12-27T20:52:53Z",
+  "updatedAt": "2026-12-28T08:45:17Z",
   "site": {
     "url": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
   "desktop": {
-    "version": "1.2.2",
-    "url": "https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.2/mianmianjudao-desktop-win-x64-v1.2.2.zip",
+    "version": "1.2.3",
+    "url": "https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.3/mianmianjudao-desktop-win-x64-v1.2.3.zip",
     "fallbackUrls": [
-      "https://ghproxy.net/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.2/mianmianjudao-desktop-win-x64-v1.2.2.zip",
-      "https://gh-proxy.com/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.2/mianmianjudao-desktop-win-x64-v1.2.2.zip"
+      "https://ghproxy.net/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.3/mianmianjudao-desktop-win-x64-v1.2.3.zip",
+      "https://gh-proxy.com/https://github.com/wangyu2754/mianmianjudao-releases/releases/download/v1.2.3/mianmianjudao-desktop-win-x64-v1.2.3.zip"
     ],
     "parts": [
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885763137828992.bin",
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885808479184027.bin",
         "size": 99000000,
-        "sha256": "afa65cbaf6d21f769770681d23cb8516fa6668221bdd8d997b8c00fac1beaac0"
+        "sha256": "617b298c1efb14824b7b557938d253e3dc66a5723785ebf1c4d85157ae00b747"
       },
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885763402408090.bin",
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885808554702873.bin",
         "size": 99000000,
-        "sha256": "1526734ef7de5c6356665fe535d4a3f7e7fced41fd7ccfe532524aad252647f3"
+        "sha256": "f87af7cff60d494c86f3392604503df296afdd2b70680bbcc79c0e6f4d9e00a9"
       },
       {
-        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885763594006553.bin",
-        "size": 68562307,
-        "sha256": "3f477be94fa60f781f0d68e66a7986f4e1ed5b229b6b9ba256d40e171f9e2603"
+        "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885808627424260.bin",
+        "size": 68564473,
+        "sha256": "c6633821f4165d07db0e826f74fef5385804d1172bc9e19fcfd3ac797f3eb47c"
       }
     ],
-    "fileName": "面面俱到-桌面端-Windows-x64-v1.2.2.zip",
-    "size": 266562307,
-    "sha256": "1e136af575319bb835e24c87e7855281819c5a13c56c317af7c73760585ab5ae",
-    "publishedAt": "2026-12-27T20:52:53Z",
+    "fileName": "面面俱到-桌面端-Windows-x64-v1.2.3.zip",
+    "size": 266564473,
+    "sha256": "89b2d75c512169c4651faf93538381364ed8366806477fcb99ce8d52dc467708",
+    "publishedAt": "2026-12-28T08:45:17Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
   },
   "mobile": {
@@ -51,17 +51,5 @@
     ],
     "publishedAt": "2026-12-27T16:28:11Z",
     "pageUrl": "https://zcnxn216eu97.doubao.link/app/app_17mtfbg27rj"
-  },
-  "hotUpdate": {
-    "id": "20261228-4",
-    "rev": 4,
-    "baseVersion": "1.2.2",
-    "url": "https://zcnxn216eu97.doubao.link/spark/app/app_17mtfbg27rj/runtime/api/v1/storage/object/bucket_aadlge7vuaadg/1885807295592522.zip",
-    "size": 703816,
-    "sha256": "acb49973b407e82ea1cefcf5090c904130ea853f1d30cd88bde283695f3a1747",
-    "notes": [
-      "修复设置页「当前运行状态」中「环境变量 Key」一行把「未检测到」和「已保存 Key」挤在一起、看起来互相矛盾的问题：现在统一显示为「共享 API Key：已保存 Key（全账号共享）」，状态清楚且窄窗口自动换行不重叠。"
-    ],
-    "publishedAt": "2026-12-28T03:45:00Z"
   }
 }
